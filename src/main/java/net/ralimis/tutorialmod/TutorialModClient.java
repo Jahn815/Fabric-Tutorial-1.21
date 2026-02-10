@@ -1,7 +1,7 @@
 package net.ralimis.tutorialmod;
 
 import net.fabricmc.api.ClientModInitializer;
-//github test
+//GitHub test
 public class TutorialModClient implements ClientModInitializer {
 
     @Override
